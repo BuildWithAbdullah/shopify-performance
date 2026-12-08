@@ -162,3 +162,11 @@ one.
 ## Licence
 
 MIT.
+
+---
+
+## Built by
+
+Built by **Abdullah Shabbir** at **Webwright Labs**. 100+ websites improved for speed, security and accessibility, across WordPress, Shopify, Wix, Squarespace, Webflow and React.
+
+Need this fixed on your own site? [workwithabdullah.dev](https://workwithabdullah.dev) &middot; [webwrightlabs.com](https://webwrightlabs.com)
